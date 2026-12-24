@@ -1,0 +1,1139 @@
+[
+  {
+    "index": 1,
+    "id": "launch",
+    "name": "启动加载",
+    "before": "prototype/all-pages/before/launch.webp",
+    "after": "prototype/all-pages/after/launch.webp",
+    "note": "按原型页面 启动加载 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 2,
+    "id": "home",
+    "name": "游戏大厅",
+    "before": "prototype/all-pages/before/home.webp",
+    "after": "prototype/all-pages/after/home.webp",
+    "note": "按原型页面 游戏大厅 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 3,
+    "id": "help",
+    "name": "玩法帮助",
+    "before": "prototype/all-pages/before/help.webp",
+    "after": "prototype/all-pages/after/help.webp",
+    "note": "按原型页面 玩法帮助 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 4,
+    "id": "energy",
+    "name": "体力兑换",
+    "before": "prototype/all-pages/before/energy.webp",
+    "after": "prototype/all-pages/after/energy.webp",
+    "note": "按原型页面 体力兑换 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 5,
+    "id": "home2",
+    "name": "双卡模式",
+    "before": "prototype/all-pages/before/home2.webp",
+    "after": "prototype/all-pages/after/home2.webp",
+    "note": "按原型页面 双卡模式 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 6,
+    "id": "home4",
+    "name": "四卡模式",
+    "before": "prototype/all-pages/before/home4.webp",
+    "after": "prototype/all-pages/after/home4.webp",
+    "note": "按原型页面 四卡模式 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 7,
+    "id": "low",
+    "name": "体力不足",
+    "before": "prototype/all-pages/before/low.webp",
+    "after": "prototype/all-pages/after/low.webp",
+    "note": "按原型页面 体力不足 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 8,
+    "id": "trade",
+    "name": "兑换完成",
+    "before": "prototype/all-pages/before/trade.webp",
+    "after": "prototype/all-pages/after/trade.webp",
+    "note": "按原型页面 兑换完成 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 9,
+    "id": "play1",
+    "name": "单卡牌桌",
+    "before": "prototype/all-pages/before/play1.webp",
+    "after": "prototype/all-pages/after/play1.webp",
+    "note": "按原型页面 单卡牌桌 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 10,
+    "id": "play2",
+    "name": "双卡牌桌",
+    "before": "prototype/all-pages/before/play2.webp",
+    "after": "prototype/all-pages/after/play2.webp",
+    "note": "按原型页面 双卡牌桌 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 11,
+    "id": "play4",
+    "name": "四卡牌桌",
+    "before": "prototype/all-pages/before/play4.webp",
+    "after": "prototype/all-pages/after/play4.webp",
+    "note": "按原型页面 四卡牌桌 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 12,
+    "id": "pause1",
+    "name": "暂停 · 单卡",
+    "before": "prototype/all-pages/before/pause1.webp",
+    "after": "prototype/all-pages/after/pause1.webp",
+    "note": "按原型页面 暂停 · 单卡 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 13,
+    "id": "zoom",
+    "name": "放大 · 卡 1–2",
+    "before": "prototype/all-pages/before/zoom.webp",
+    "after": "prototype/all-pages/after/zoom.webp",
+    "note": "按原型页面 放大 · 卡 1–2 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 14,
+    "id": "zoom2",
+    "name": "放大 · 卡 3–4",
+    "before": "prototype/all-pages/before/zoom2.webp",
+    "after": "prototype/all-pages/after/zoom2.webp",
+    "note": "按原型页面 放大 · 卡 3–4 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 15,
+    "id": "pause2",
+    "name": "暂停 · 双卡",
+    "before": "prototype/all-pages/before/pause2.webp",
+    "after": "prototype/all-pages/after/pause2.webp",
+    "note": "按原型页面 暂停 · 双卡 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 16,
+    "id": "pause4",
+    "name": "暂停 · 四卡",
+    "before": "prototype/all-pages/before/pause4.webp",
+    "after": "prototype/all-pages/after/pause4.webp",
+    "note": "按原型页面 暂停 · 四卡 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 17,
+    "id": "ready1",
+    "name": "单卡开局",
+    "before": "prototype/all-pages/before/ready1.webp",
+    "after": "prototype/all-pages/after/ready1.webp",
+    "note": "按原型页面 单卡开局 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 18,
+    "id": "ready2",
+    "name": "双卡开局",
+    "before": "prototype/all-pages/before/ready2.webp",
+    "after": "prototype/all-pages/after/ready2.webp",
+    "note": "按原型页面 双卡开局 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 19,
+    "id": "ready4",
+    "name": "四卡开局",
+    "before": "prototype/all-pages/before/ready4.webp",
+    "after": "prototype/all-pages/after/ready4.webp",
+    "note": "按原型页面 四卡开局 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 20,
+    "id": "progress",
+    "name": "本局详情",
+    "before": "prototype/all-pages/before/progress.webp",
+    "after": "prototype/all-pages/after/progress.webp",
+    "note": "按原型页面 本局详情 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 21,
+    "id": "rules",
+    "name": "局内帮助",
+    "before": "prototype/all-pages/before/rules.webp",
+    "after": "prototype/all-pages/after/rules.webp",
+    "note": "按原型页面 局内帮助 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 22,
+    "id": "rules2",
+    "name": "奖励说明",
+    "before": "prototype/all-pages/before/rules2.webp",
+    "after": "prototype/all-pages/after/rules2.webp",
+    "note": "按原型页面 奖励说明 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 23,
+    "id": "help2",
+    "name": "帮助 · 下半页",
+    "before": "prototype/all-pages/before/help2.webp",
+    "after": "prototype/all-pages/after/help2.webp",
+    "note": "按原型页面 帮助 · 下半页 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 24,
+    "id": "gameWallet",
+    "name": "局内提现 · PayPal",
+    "before": "prototype/all-pages/before/gameWallet.webp",
+    "after": "prototype/all-pages/after/gameWallet.webp",
+    "note": "按原型页面 局内提现 · PayPal 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 25,
+    "id": "gameCashApp",
+    "name": "局内提现 · Cash App",
+    "before": "prototype/all-pages/before/gameCashApp.webp",
+    "after": "prototype/all-pages/after/gameCashApp.webp",
+    "note": "按原型页面 局内提现 · Cash App 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 26,
+    "id": "gameOrders",
+    "name": "局内订单记录",
+    "before": "prototype/all-pages/before/gameOrders.webp",
+    "after": "prototype/all-pages/after/gameOrders.webp",
+    "note": "按原型页面 局内订单记录 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 27,
+    "id": "gameGuide",
+    "name": "赚取现金 · 返回游戏",
+    "before": "prototype/all-pages/before/gameGuide.webp",
+    "after": "prototype/all-pages/after/gameGuide.webp",
+    "note": "按原型页面 赚取现金 · 返回游戏 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 28,
+    "id": "gameEarn",
+    "name": "局内差额 · $500",
+    "before": "prototype/all-pages/before/gameEarn.webp",
+    "after": "prototype/all-pages/after/gameEarn.webp",
+    "note": "按原型页面 局内差额 · $500 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 29,
+    "id": "gameEarn100000",
+    "name": "局内差额 · $1,000",
+    "before": "prototype/all-pages/before/gameEarn100000.webp",
+    "after": "prototype/all-pages/after/gameEarn100000.webp",
+    "note": "按原型页面 局内差额 · $1,000 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 30,
+    "id": "gameEarn150000",
+    "name": "局内差额 · $1,500",
+    "before": "prototype/all-pages/before/gameEarn150000.webp",
+    "after": "prototype/all-pages/after/gameEarn150000.webp",
+    "note": "按原型页面 局内差额 · $1,500 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 31,
+    "id": "gameEarn200000",
+    "name": "局内差额 · $2,000",
+    "before": "prototype/all-pages/before/gameEarn200000.webp",
+    "after": "prototype/all-pages/after/gameEarn200000.webp",
+    "note": "按原型页面 局内差额 · $2,000 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 32,
+    "id": "learnMark",
+    "name": "首球 · 点中号码",
+    "before": "prototype/all-pages/before/learnMark.webp",
+    "after": "prototype/all-pages/after/learnMark.webp",
+    "note": "按原型页面 首球 · 点中号码 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 33,
+    "id": "learnSpeed",
+    "name": "调整叫号速度",
+    "before": "prototype/all-pages/before/learnSpeed.webp",
+    "after": "prototype/all-pages/after/learnSpeed.webp",
+    "note": "按原型页面 调整叫号速度 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 34,
+    "id": "learnCollect",
+    "name": "收集星星 · 1/3",
+    "before": "prototype/all-pages/before/learnCollect.webp",
+    "after": "prototype/all-pages/after/learnCollect.webp",
+    "note": "按原型页面 收集星星 · 1/3 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 35,
+    "id": "learnTwo",
+    "name": "收集星星 · 2/3",
+    "before": "prototype/all-pages/before/learnTwo.webp",
+    "after": "prototype/all-pages/after/learnTwo.webp",
+    "note": "按原型页面 收集星星 · 2/3 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 36,
+    "id": "learnBoost",
+    "name": "首次满星 · 3/3",
+    "before": "prototype/all-pages/before/learnBoost.webp",
+    "after": "prototype/all-pages/after/learnBoost.webp",
+    "note": "按原型页面 首次满星 · 3/3 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 37,
+    "id": "learnFlight",
+    "name": "星条投放奖励",
+    "before": "prototype/all-pages/before/learnFlight.webp",
+    "after": "prototype/all-pages/after/learnFlight.webp",
+    "note": "按原型页面 星条投放奖励 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 38,
+    "id": "learnDrop",
+    "name": "奖励落格",
+    "before": "prototype/all-pages/before/learnDrop.webp",
+    "after": "prototype/all-pages/after/learnDrop.webp",
+    "note": "按原型页面 奖励落格 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 39,
+    "id": "learnBadge",
+    "name": "点中彩蛋格",
+    "before": "prototype/all-pages/before/learnBadge.webp",
+    "after": "prototype/all-pages/after/learnBadge.webp",
+    "note": "按原型页面 点中彩蛋格 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 40,
+    "id": "topic1",
+    "name": "彩蛋和锤子说明",
+    "before": "prototype/all-pages/before/topic1.webp",
+    "after": "prototype/all-pages/after/topic1.webp",
+    "note": "按原型页面 彩蛋和锤子说明 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 41,
+    "id": "learnWord",
+    "name": "点中转盘格",
+    "before": "prototype/all-pages/before/learnWord.webp",
+    "after": "prototype/all-pages/after/learnWord.webp",
+    "note": "按原型页面 点中转盘格 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 42,
+    "id": "topic2",
+    "name": "FREE SPIN 说明",
+    "before": "prototype/all-pages/before/topic2.webp",
+    "after": "prototype/all-pages/after/topic2.webp",
+    "note": "按原型页面 FREE SPIN 说明 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 43,
+    "id": "learnCash",
+    "name": "点中绿钞格",
+    "before": "prototype/all-pages/before/learnCash.webp",
+    "after": "prototype/all-pages/after/learnCash.webp",
+    "note": "按原型页面 点中绿钞格 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 44,
+    "id": "cashPrize",
+    "name": "游戏现金入账",
+    "before": "prototype/all-pages/before/cashPrize.webp",
+    "after": "prototype/all-pages/after/cashPrize.webp",
+    "note": "按原型页面 游戏现金入账 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 45,
+    "id": "learnHammer",
+    "name": "点中锤子格",
+    "before": "prototype/all-pages/before/learnHammer.webp",
+    "after": "prototype/all-pages/after/learnHammer.webp",
+    "note": "按原型页面 点中锤子格 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 46,
+    "id": "learnLine",
+    "name": "点中对角线末格",
+    "before": "prototype/all-pages/before/learnLine.webp",
+    "after": "prototype/all-pages/after/learnLine.webp",
+    "note": "按原型页面 点中对角线末格 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 47,
+    "id": "coinBefore",
+    "name": "普通金币格",
+    "before": "prototype/all-pages/before/coinBefore.webp",
+    "after": "prototype/all-pages/after/coinBefore.webp",
+    "note": "按原型页面 普通金币格 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 48,
+    "id": "rank2",
+    "name": "双重 Bingo",
+    "before": "prototype/all-pages/before/rank2.webp",
+    "after": "prototype/all-pages/after/rank2.webp",
+    "note": "按原型页面 双重 Bingo 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 49,
+    "id": "rank3",
+    "name": "三重 Bingo",
+    "before": "prototype/all-pages/before/rank3.webp",
+    "after": "prototype/all-pages/after/rank3.webp",
+    "note": "按原型页面 三重 Bingo 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 50,
+    "id": "rank4",
+    "name": "四重 Bingo",
+    "before": "prototype/all-pages/before/rank4.webp",
+    "after": "prototype/all-pages/after/rank4.webp",
+    "note": "按原型页面 四重 Bingo 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 51,
+    "id": "learnOffer",
+    "name": "教学局 · 加球选择",
+    "before": "prototype/all-pages/before/learnOffer.webp",
+    "after": "prototype/all-pages/after/learnOffer.webp",
+    "note": "按原型页面 教学局 · 加球选择 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 52,
+    "id": "addBall1",
+    "name": "加球 28 · 金币",
+    "before": "prototype/all-pages/before/addBall1.webp",
+    "after": "prototype/all-pages/after/addBall1.webp",
+    "note": "按原型页面 加球 28 · 金币 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 53,
+    "id": "addBall10",
+    "name": "加球 29 · 字母",
+    "before": "prototype/all-pages/before/addBall10.webp",
+    "after": "prototype/all-pages/after/addBall10.webp",
+    "note": "按原型页面 加球 29 · 字母 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 54,
+    "id": "addBall17",
+    "name": "加球 30 · 金币",
+    "before": "prototype/all-pages/before/addBall17.webp",
+    "after": "prototype/all-pages/after/addBall17.webp",
+    "note": "按原型页面 加球 30 · 金币 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 55,
+    "id": "addBall49",
+    "name": "加球 31 · 四角",
+    "before": "prototype/all-pages/before/addBall49.webp",
+    "after": "prototype/all-pages/after/addBall49.webp",
+    "note": "按原型页面 加球 31 · 四角 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 56,
+    "id": "bingo5",
+    "name": "第五次 Bingo",
+    "before": "prototype/all-pages/before/bingo5.webp",
+    "after": "prototype/all-pages/after/bingo5.webp",
+    "note": "按原型页面 第五次 Bingo 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 57,
+    "id": "learnResult",
+    "name": "首局结算",
+    "before": "prototype/all-pages/before/learnResult.webp",
+    "after": "prototype/all-pages/after/learnResult.webp",
+    "note": "按原型页面 首局结算 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 58,
+    "id": "learnFlip",
+    "name": "首局翻牌 · 7 次免费",
+    "before": "prototype/all-pages/before/learnFlip.webp",
+    "after": "prototype/all-pages/after/learnFlip.webp",
+    "note": "按原型页面 首局翻牌 · 7 次免费 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 59,
+    "id": "learnPick",
+    "name": "首局翻牌 · 已翻 1 张",
+    "before": "prototype/all-pages/before/learnPick.webp",
+    "after": "prototype/all-pages/after/learnPick.webp",
+    "note": "按原型页面 首局翻牌 · 已翻 1 张 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 60,
+    "id": "learnSeven",
+    "name": "首局翻牌 · 已翻 7 张",
+    "before": "prototype/all-pages/before/learnSeven.webp",
+    "after": "prototype/all-pages/after/learnSeven.webp",
+    "note": "按原型页面 首局翻牌 · 已翻 7 张 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 61,
+    "id": "learnNine",
+    "name": "首局翻牌 · 已翻 9 张",
+    "before": "prototype/all-pages/before/learnNine.webp",
+    "after": "prototype/all-pages/after/learnNine.webp",
+    "note": "按原型页面 首局翻牌 · 已翻 9 张 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 62,
+    "id": "learnCue",
+    "name": "首次钱包引导",
+    "before": "prototype/all-pages/before/learnCue.webp",
+    "after": "prototype/all-pages/after/learnCue.webp",
+    "note": "按原型页面 首次钱包引导 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 63,
+    "id": "learnWallet",
+    "name": "首局后提现 · PayPal",
+    "before": "prototype/all-pages/before/learnWallet.webp",
+    "after": "prototype/all-pages/after/learnWallet.webp",
+    "note": "按原型页面 首局后提现 · PayPal 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 64,
+    "id": "learnCashApp",
+    "name": "首局后提现 · Cash App",
+    "before": "prototype/all-pages/before/learnCashApp.webp",
+    "after": "prototype/all-pages/after/learnCashApp.webp",
+    "note": "按原型页面 首局后提现 · Cash App 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 65,
+    "id": "learnOrders",
+    "name": "首局后订单",
+    "before": "prototype/all-pages/before/learnOrders.webp",
+    "after": "prototype/all-pages/after/learnOrders.webp",
+    "note": "按原型页面 首局后订单 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 66,
+    "id": "learnGuide",
+    "name": "首局后现金说明",
+    "before": "prototype/all-pages/before/learnGuide.webp",
+    "after": "prototype/all-pages/after/learnGuide.webp",
+    "note": "按原型页面 首局后现金说明 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 67,
+    "id": "learnEarn",
+    "name": "首局后差额 · $500",
+    "before": "prototype/all-pages/before/learnEarn.webp",
+    "after": "prototype/all-pages/after/learnEarn.webp",
+    "note": "按原型页面 首局后差额 · $500 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 68,
+    "id": "learnEarn100000",
+    "name": "首局后差额 · $1,000",
+    "before": "prototype/all-pages/before/learnEarn100000.webp",
+    "after": "prototype/all-pages/after/learnEarn100000.webp",
+    "note": "按原型页面 首局后差额 · $1,000 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 69,
+    "id": "learnEarn150000",
+    "name": "首局后差额 · $1,500",
+    "before": "prototype/all-pages/before/learnEarn150000.webp",
+    "after": "prototype/all-pages/after/learnEarn150000.webp",
+    "note": "按原型页面 首局后差额 · $1,500 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 70,
+    "id": "learnEarn200000",
+    "name": "首局后差额 · $2,000",
+    "before": "prototype/all-pages/before/learnEarn200000.webp",
+    "after": "prototype/all-pages/after/learnEarn200000.webp",
+    "note": "按原型页面 首局后差额 · $2,000 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 71,
+    "id": "learnHome",
+    "name": "教学结束 · 返回大厅",
+    "before": "prototype/all-pages/before/learnHome.webp",
+    "after": "prototype/all-pages/after/learnHome.webp",
+    "note": "按原型页面 教学结束 · 返回大厅 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 72,
+    "id": "extra",
+    "name": "加球选择",
+    "before": "prototype/all-pages/before/extra.webp",
+    "after": "prototype/all-pages/after/extra.webp",
+    "note": "按原型页面 加球选择 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 73,
+    "id": "more",
+    "name": "追加叫号",
+    "before": "prototype/all-pages/before/more.webp",
+    "after": "prototype/all-pages/after/more.webp",
+    "note": "按原型页面 追加叫号 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 74,
+    "id": "end",
+    "name": "对局结束",
+    "before": "prototype/all-pages/before/end.webp",
+    "after": "prototype/all-pages/after/end.webp",
+    "note": "按原型页面 对局结束 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 75,
+    "id": "win",
+    "name": "胜利过场",
+    "before": "prototype/all-pages/before/win.webp",
+    "after": "prototype/all-pages/after/win.webp",
+    "note": "按原型页面 胜利过场 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 76,
+    "id": "result",
+    "name": "胜利结算",
+    "before": "prototype/all-pages/before/result.webp",
+    "after": "prototype/all-pages/after/result.webp",
+    "note": "按原型页面 胜利结算 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 77,
+    "id": "loss",
+    "name": "普通结算",
+    "before": "prototype/all-pages/before/loss.webp",
+    "after": "prototype/all-pages/after/loss.webp",
+    "note": "按原型页面 普通结算 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 78,
+    "id": "bingo",
+    "name": "首次 Bingo 奖励",
+    "before": "prototype/all-pages/before/bingo.webp",
+    "after": "prototype/all-pages/after/bingo.webp",
+    "note": "按原型页面 首次 Bingo 奖励 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 79,
+    "id": "coins",
+    "name": "金币直接入账",
+    "before": "prototype/all-pages/before/coins.webp",
+    "after": "prototype/all-pages/after/coins.webp",
+    "note": "按原型页面 金币直接入账 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 80,
+    "id": "egg",
+    "name": "砸彩蛋",
+    "before": "prototype/all-pages/before/egg.webp",
+    "after": "prototype/all-pages/after/egg.webp",
+    "note": "按原型页面 砸彩蛋 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 81,
+    "id": "eggWin",
+    "name": "彩蛋奖励",
+    "before": "prototype/all-pages/before/eggWin.webp",
+    "after": "prototype/all-pages/after/eggWin.webp",
+    "note": "按原型页面 彩蛋奖励 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 82,
+    "id": "spin",
+    "name": "幸运转盘",
+    "before": "prototype/all-pages/before/spin.webp",
+    "after": "prototype/all-pages/after/spin.webp",
+    "note": "按原型页面 幸运转盘 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 83,
+    "id": "spinWin",
+    "name": "转盘奖励",
+    "before": "prototype/all-pages/before/spinWin.webp",
+    "after": "prototype/all-pages/after/spinWin.webp",
+    "note": "按原型页面 转盘奖励 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 84,
+    "id": "flip",
+    "name": "星星翻牌",
+    "before": "prototype/all-pages/before/flip.webp",
+    "after": "prototype/all-pages/after/flip.webp",
+    "note": "按原型页面 星星翻牌 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 85,
+    "id": "flip3",
+    "name": "翻牌中",
+    "before": "prototype/all-pages/before/flip3.webp",
+    "after": "prototype/all-pages/after/flip3.webp",
+    "note": "按原型页面 翻牌中 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 86,
+    "id": "flip9",
+    "name": "翻牌完成",
+    "before": "prototype/all-pages/before/flip9.webp",
+    "after": "prototype/all-pages/after/flip9.webp",
+    "note": "按原型页面 翻牌完成 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 87,
+    "id": "wallet",
+    "name": "提现 · PayPal",
+    "before": "prototype/all-pages/before/wallet.webp",
+    "after": "prototype/all-pages/after/wallet.webp",
+    "note": "按原型页面 提现 · PayPal 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 88,
+    "id": "cashApp",
+    "name": "提现 · Cash App",
+    "before": "prototype/all-pages/before/cashApp.webp",
+    "after": "prototype/all-pages/after/cashApp.webp",
+    "note": "按原型页面 提现 · Cash App 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 89,
+    "id": "guide",
+    "name": "现金获取说明",
+    "before": "prototype/all-pages/before/guide.webp",
+    "after": "prototype/all-pages/after/guide.webp",
+    "note": "按原型页面 现金获取说明 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 90,
+    "id": "earn",
+    "name": "余额不足 · $500",
+    "before": "prototype/all-pages/before/earn.webp",
+    "after": "prototype/all-pages/after/earn.webp",
+    "note": "按原型页面 余额不足 · $500 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 91,
+    "id": "earn100000",
+    "name": "余额不足 · $1,000",
+    "before": "prototype/all-pages/before/earn100000.webp",
+    "after": "prototype/all-pages/after/earn100000.webp",
+    "note": "按原型页面 余额不足 · $1,000 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 92,
+    "id": "earn150000",
+    "name": "余额不足 · $1,500",
+    "before": "prototype/all-pages/before/earn150000.webp",
+    "after": "prototype/all-pages/after/earn150000.webp",
+    "note": "按原型页面 余额不足 · $1,500 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 93,
+    "id": "earn200000",
+    "name": "余额不足 · $2,000",
+    "before": "prototype/all-pages/before/earn200000.webp",
+    "after": "prototype/all-pages/after/earn200000.webp",
+    "note": "按原型页面 余额不足 · $2,000 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 94,
+    "id": "orders",
+    "name": "订单空状态",
+    "before": "prototype/all-pages/before/orders.webp",
+    "after": "prototype/all-pages/after/orders.webp",
+    "note": "按原型页面 订单空状态 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 95,
+    "id": "funded",
+    "name": "达标 · PayPal",
+    "before": "prototype/all-pages/before/funded.webp",
+    "after": "prototype/all-pages/after/funded.webp",
+    "note": "按原型页面 达标 · PayPal 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 96,
+    "id": "confirm",
+    "name": "确认 · PayPal",
+    "before": "prototype/all-pages/before/confirm.webp",
+    "after": "prototype/all-pages/after/confirm.webp",
+    "note": "按原型页面 确认 · PayPal 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 97,
+    "id": "submitted",
+    "name": "申请等待中",
+    "before": "prototype/all-pages/before/submitted.webp",
+    "after": "prototype/all-pages/after/submitted.webp",
+    "note": "按原型页面 申请等待中 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 98,
+    "id": "queue",
+    "name": "排队进度",
+    "before": "prototype/all-pages/before/queue.webp",
+    "after": "prototype/all-pages/after/queue.webp",
+    "note": "按原型页面 排队进度 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 99,
+    "id": "funded2",
+    "name": "达标 · Cash App",
+    "before": "prototype/all-pages/before/funded2.webp",
+    "after": "prototype/all-pages/after/funded2.webp",
+    "note": "按原型页面 达标 · Cash App 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 100,
+    "id": "confirm2",
+    "name": "确认 · Cash App",
+    "before": "prototype/all-pages/before/confirm2.webp",
+    "after": "prototype/all-pages/after/confirm2.webp",
+    "note": "按原型页面 确认 · Cash App 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 101,
+    "id": "submitted2",
+    "name": "Cash App 等待中",
+    "before": "prototype/all-pages/before/submitted2.webp",
+    "after": "prototype/all-pages/after/submitted2.webp",
+    "note": "按原型页面 Cash App 等待中 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 102,
+    "id": "preferences",
+    "name": "正式版设置",
+    "before": "prototype/all-pages/before/preferences.webp",
+    "after": "prototype/all-pages/after/preferences.webp",
+    "note": "按原型页面 正式版设置 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 103,
+    "id": "privacy",
+    "name": "隐私说明",
+    "before": "prototype/all-pages/before/privacy.webp",
+    "after": "prototype/all-pages/after/privacy.webp",
+    "note": "按原型页面 隐私说明 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 104,
+    "id": "feedback",
+    "name": "意见反馈",
+    "before": "prototype/all-pages/before/feedback.webp",
+    "after": "prototype/all-pages/after/feedback.webp",
+    "note": "按原型页面 意见反馈 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 105,
+    "id": "settings",
+    "name": "内测版设置",
+    "before": "prototype/all-pages/before/settings.webp",
+    "after": "prototype/all-pages/after/settings.webp",
+    "note": "按原型页面 内测版设置 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 106,
+    "id": "debug",
+    "name": "调试菜单",
+    "before": "prototype/all-pages/before/debug.webp",
+    "after": "prototype/all-pages/after/debug.webp",
+    "note": "按原型页面 调试菜单 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 107,
+    "id": "debug2",
+    "name": "调试菜单 · 下半页",
+    "before": "prototype/all-pages/before/debug2.webp",
+    "after": "prototype/all-pages/after/debug2.webp",
+    "note": "按原型页面 调试菜单 · 下半页 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 108,
+    "id": "balance",
+    "name": "金币与体力",
+    "before": "prototype/all-pages/before/balance.webp",
+    "after": "prototype/all-pages/after/balance.webp",
+    "note": "按原型页面 金币与体力 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 109,
+    "id": "cash",
+    "name": "现金与订单",
+    "before": "prototype/all-pages/before/cash.webp",
+    "after": "prototype/all-pages/after/cash.webp",
+    "note": "按原型页面 现金与订单 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 110,
+    "id": "language",
+    "name": "语言选项",
+    "before": "prototype/all-pages/before/language.webp",
+    "after": "prototype/all-pages/after/language.webp",
+    "note": "按原型页面 语言选项 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 111,
+    "id": "region",
+    "name": "地区选项",
+    "before": "prototype/all-pages/before/region.webp",
+    "after": "prototype/all-pages/after/region.webp",
+    "note": "按原型页面 地区选项 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 112,
+    "id": "levels",
+    "name": "L01 · 关卡信息",
+    "before": "prototype/all-pages/before/levels.webp",
+    "after": "prototype/all-pages/after/levels.webp",
+    "note": "按原型页面 L01 · 关卡信息 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 113,
+    "id": "level2",
+    "name": "L02 · 关卡信息",
+    "before": "prototype/all-pages/before/level2.webp",
+    "after": "prototype/all-pages/after/level2.webp",
+    "note": "按原型页面 L02 · 关卡信息 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 114,
+    "id": "level3",
+    "name": "L03 · 关卡信息",
+    "before": "prototype/all-pages/before/level3.webp",
+    "after": "prototype/all-pages/after/level3.webp",
+    "note": "按原型页面 L03 · 关卡信息 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 115,
+    "id": "level4",
+    "name": "L04 · 关卡信息",
+    "before": "prototype/all-pages/before/level4.webp",
+    "after": "prototype/all-pages/after/level4.webp",
+    "note": "按原型页面 L04 · 关卡信息 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 116,
+    "id": "level5",
+    "name": "L05 · 关卡信息",
+    "before": "prototype/all-pages/before/level5.webp",
+    "after": "prototype/all-pages/after/level5.webp",
+    "note": "按原型页面 L05 · 关卡信息 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 117,
+    "id": "level6",
+    "name": "L06 · 关卡信息",
+    "before": "prototype/all-pages/before/level6.webp",
+    "after": "prototype/all-pages/after/level6.webp",
+    "note": "按原型页面 L06 · 关卡信息 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 118,
+    "id": "level7",
+    "name": "L07 · 关卡信息",
+    "before": "prototype/all-pages/before/level7.webp",
+    "after": "prototype/all-pages/after/level7.webp",
+    "note": "按原型页面 L07 · 关卡信息 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 119,
+    "id": "level8",
+    "name": "L08 · 关卡信息",
+    "before": "prototype/all-pages/before/level8.webp",
+    "after": "prototype/all-pages/after/level8.webp",
+    "note": "按原型页面 L08 · 关卡信息 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 120,
+    "id": "level9",
+    "name": "L09 · 关卡信息",
+    "before": "prototype/all-pages/before/level9.webp",
+    "after": "prototype/all-pages/after/level9.webp",
+    "note": "按原型页面 L09 · 关卡信息 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 121,
+    "id": "level10",
+    "name": "L10 · 关卡信息",
+    "before": "prototype/all-pages/before/level10.webp",
+    "after": "prototype/all-pages/after/level10.webp",
+    "note": "按原型页面 L10 · 关卡信息 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 122,
+    "id": "level11",
+    "name": "L11 · 关卡信息",
+    "before": "prototype/all-pages/before/level11.webp",
+    "after": "prototype/all-pages/after/level11.webp",
+    "note": "按原型页面 L11 · 关卡信息 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 123,
+    "id": "level12",
+    "name": "L12 · 关卡信息",
+    "before": "prototype/all-pages/before/level12.webp",
+    "after": "prototype/all-pages/after/level12.webp",
+    "note": "按原型页面 L12 · 关卡信息 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 124,
+    "id": "challenge",
+    "name": "L01 · 挑战牌桌",
+    "before": "prototype/all-pages/before/challenge.webp",
+    "after": "prototype/all-pages/after/challenge.webp",
+    "note": "按原型页面 L01 · 挑战牌桌 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 125,
+    "id": "challenge2",
+    "name": "L02 · 挑战牌桌",
+    "before": "prototype/all-pages/before/challenge2.webp",
+    "after": "prototype/all-pages/after/challenge2.webp",
+    "note": "按原型页面 L02 · 挑战牌桌 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 126,
+    "id": "challenge3",
+    "name": "L03 · 挑战牌桌",
+    "before": "prototype/all-pages/before/challenge3.webp",
+    "after": "prototype/all-pages/after/challenge3.webp",
+    "note": "按原型页面 L03 · 挑战牌桌 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 127,
+    "id": "challenge4",
+    "name": "L04 · 挑战牌桌",
+    "before": "prototype/all-pages/before/challenge4.webp",
+    "after": "prototype/all-pages/after/challenge4.webp",
+    "note": "按原型页面 L04 · 挑战牌桌 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 128,
+    "id": "challenge5",
+    "name": "L05 · 挑战牌桌",
+    "before": "prototype/all-pages/before/challenge5.webp",
+    "after": "prototype/all-pages/after/challenge5.webp",
+    "note": "按原型页面 L05 · 挑战牌桌 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 129,
+    "id": "challenge6",
+    "name": "L06 · 挑战牌桌",
+    "before": "prototype/all-pages/before/challenge6.webp",
+    "after": "prototype/all-pages/after/challenge6.webp",
+    "note": "按原型页面 L06 · 挑战牌桌 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 130,
+    "id": "challenge7",
+    "name": "L07 · 挑战牌桌",
+    "before": "prototype/all-pages/before/challenge7.webp",
+    "after": "prototype/all-pages/after/challenge7.webp",
+    "note": "按原型页面 L07 · 挑战牌桌 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 131,
+    "id": "challenge8",
+    "name": "L08 · 挑战牌桌",
+    "before": "prototype/all-pages/before/challenge8.webp",
+    "after": "prototype/all-pages/after/challenge8.webp",
+    "note": "按原型页面 L08 · 挑战牌桌 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 132,
+    "id": "challenge9",
+    "name": "L09 · 挑战牌桌",
+    "before": "prototype/all-pages/before/challenge9.webp",
+    "after": "prototype/all-pages/after/challenge9.webp",
+    "note": "按原型页面 L09 · 挑战牌桌 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 133,
+    "id": "challenge10",
+    "name": "L10 · 挑战牌桌",
+    "before": "prototype/all-pages/before/challenge10.webp",
+    "after": "prototype/all-pages/after/challenge10.webp",
+    "note": "按原型页面 L10 · 挑战牌桌 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 134,
+    "id": "challenge11",
+    "name": "L11 · 挑战牌桌",
+    "before": "prototype/all-pages/before/challenge11.webp",
+    "after": "prototype/all-pages/after/challenge11.webp",
+    "note": "按原型页面 L11 · 挑战牌桌 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 135,
+    "id": "challenge12",
+    "name": "L12 · 挑战牌桌",
+    "before": "prototype/all-pages/before/challenge12.webp",
+    "after": "prototype/all-pages/after/challenge12.webp",
+    "note": "按原型页面 L12 · 挑战牌桌 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 136,
+    "id": "levelPause",
+    "name": "教学暂停",
+    "before": "prototype/all-pages/before/levelPause.webp",
+    "after": "prototype/all-pages/after/levelPause.webp",
+    "note": "按原型页面 教学暂停 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 137,
+    "id": "locked",
+    "name": "彩蛋 · 未解锁",
+    "before": "prototype/all-pages/before/locked.webp",
+    "after": "prototype/all-pages/after/locked.webp",
+    "note": "按原型页面 彩蛋 · 未解锁 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 138,
+    "id": "locked2",
+    "name": "转盘 · 未解锁",
+    "before": "prototype/all-pages/before/locked2.webp",
+    "after": "prototype/all-pages/after/locked2.webp",
+    "note": "按原型页面 转盘 · 未解锁 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 139,
+    "id": "locked3",
+    "name": "翻牌 · 未解锁",
+    "before": "prototype/all-pages/before/locked3.webp",
+    "after": "prototype/all-pages/after/locked3.webp",
+    "note": "按原型页面 翻牌 · 未解锁 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 140,
+    "id": "room",
+    "name": "彩蛋 · 可领取",
+    "before": "prototype/all-pages/before/room.webp",
+    "after": "prototype/all-pages/after/room.webp",
+    "note": "按原型页面 彩蛋 · 可领取 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 141,
+    "id": "room2",
+    "name": "转盘 · 可领取",
+    "before": "prototype/all-pages/before/room2.webp",
+    "after": "prototype/all-pages/after/room2.webp",
+    "note": "按原型页面 转盘 · 可领取 对照研发原版与新版效果图。"
+  },
+  {
+    "index": 142,
+    "id": "room3",
+    "name": "翻牌 · 可领取",
+    "before": "prototype/all-pages/before/room3.webp",
+    "after": "prototype/all-pages/after/room3.webp",
+    "note": "按原型页面 翻牌 · 可领取 对照研发原版与新版效果图。"
+  }
+]
+
